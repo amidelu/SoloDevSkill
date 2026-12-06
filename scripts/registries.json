@@ -1,0 +1,12 @@
+{
+  "_comment": "GitHub repos that follow the <path>/<skill-name>/SKILL.md layout. search_registry.py lists them via the public GitHub API and scores locally, so searching costs no model tokens. Add repos here; the 'antigravity' list is used when the user works in Antigravity. Community repos are unvetted: the skill always shows the source and asks before installing.",
+  "claude": [
+    {"repo": "anthropics/skills", "path": "skills", "label": "Anthropic official"}
+  ],
+  "antigravity": [
+    {"repo": "sickn33/antigravity-awesome-skills", "path": "skills", "label": "Antigravity community collection"}
+  ],
+  "shared": [
+    {"repo": "vercel-labs/agent-skills", "path": "skills", "label": "Vercel agent skills"}
+  ]
+}
